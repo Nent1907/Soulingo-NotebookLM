@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.next/
+.DS_Store
+*.db
+dist/
+build/
+.vscode/
+*.log
